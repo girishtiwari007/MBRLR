@@ -10,9 +10,9 @@
       },
       "Demand 04 / SMH 02": {
         "2026-27": {
-          "oba": 3809302,
+          "oba": 3882862,
           "ae": 2558576,
-          "bp": 2222093
+          "bp": 2265003
         }
       },
       "Demand 05 / SMH 03": {
@@ -88,12 +88,12 @@
     }
   },
   "summary": {
-    "generatedAt": "2026-11-10T10:35:07+05:30",
+    "generatedAt": "2026-11-20T16:28:26+05:30",
     "latestMonth": "NOV 2026",
     "bpMode": "Completed through OCT 2026; NOV 2026 is current running month; latest uploaded actual month detected as NOV 2026",
     "demandRows": 12,
-    "demandMainOBA": 32925873,
-    "demandMainBP": 19206760,
+    "demandMainOBA": 32999433,
+    "demandMainBP": 19249670,
     "demandMainAE": 24921722
   }
 }

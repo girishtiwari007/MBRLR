@@ -1,6 +1,6 @@
 [
   {
-    "at": "2026-11-10T10:35:07+05:30",
+    "at": "2026-11-20T16:28:26+05:30",
     "action": "Local source files detected by sheet contents, parsed, verified and written into static portal data",
     "status": "confirmed",
     "files": [
@@ -8,19 +8,19 @@
       "PU-wise Month-wise Actual: PU-MONTH-ACTUAL.xls",
       "Department / SMH PU-wise Budget: PU-DEPT-DEMAND-SMH-BUDGET.xls",
       "Department / SMH PU-wise Month-wise Actual: PU-DEPT-DEMAND-SMH-ACTUAL.xls",
-      "Demand/SMH Budget Summary: DEMAND-SMH-BUGDET.xls",
+      "Demand/SMH Budget Summary: demand-smh-budget.xls",
       "Demand/SMH Month-wise Actual Summary: DEMAND-SMH-ACTUAL.xls"
     ],
     "summary": {
       "puBudgetRows": 47,
       "puMonthRows": 40,
       "detailRows": 922,
-      "detailBudget": 34475286,
-      "detailActual": 26271735,
+      "detailBudget": 34548846,
+      "detailActual": 26401520,
       "demandRows": 12,
       "latestMonth": "NOV 2026",
       "demandMainAECompleted": 24921722,
-      "demandMainBPCompleted": 19206760,
+      "demandMainBPCompleted": 19249670,
       "pyBudgetRows": 0,
       "pyMonthRows": 0,
       "unit": "Rs '000"

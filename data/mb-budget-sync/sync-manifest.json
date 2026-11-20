@@ -3,13 +3,13 @@
   "mode": "local-portal-sync",
   "sourceRepo": "D:\\PORTAL DATA\\current year",
   "targetRepo": "D:\\github\\MBRLR",
-  "sourceRevision": "3201baca514d",
-  "assetVersion": "20261110-history-compare19-autoexports-3201baca514d",
+  "sourceRevision": "102566161784",
+  "assetVersion": "20261120-history-compare19-autoexports-102566161784",
   "calculationValidation": {
     "ok": true,
     "puMonthMismatches": 0,
     "detailRows": 922,
-    "detailActual": 26271735,
+    "detailActual": 26401520,
     "demandRows": 12,
     "demandMainAE": 24921722
   },
@@ -45,7 +45,7 @@
       "tab-backup",
       "tab-admin"
     ],
-    "freshAsset": "20261110-history-compare19-autoexports-3201baca514d",
+    "freshAsset": "20261120-history-compare19-autoexports-102566161784",
     "reportingMonthIndex": 7,
     "uploadControls": 0
   },
@@ -75,9 +75,9 @@
     "selectionMode": "manual"
   },
   "financialYear": "2026-2027",
-  "generatedAt": "2026-11-10T10:35:07+05:30",
-  "syncedAt": "2026-11-10T10:35:07+05:30",
-  "confirmedAt": "2026-11-10T10:35:07+05:30",
+  "generatedAt": "2026-11-20T16:28:26+05:30",
+  "syncedAt": "2026-11-20T16:28:26+05:30",
+  "confirmedAt": "2026-11-20T16:28:26+05:30",
   "counts": {
     "sourceFiles": 6,
     "processedFiles": 4,
@@ -92,8 +92,8 @@
       "roleLabel": "PU-wise Budget Available",
       "relativePath": "data/source-files/2026-2027/pu-budget.xls",
       "size": 22016,
-      "modifiedAt": "2026-11-10T10:30:09",
-      "sha256": "1dc59d10aa7bc3bd565e27df12e00cbad333f6772c2947ccafdf71d0caa7cdfa",
+      "modifiedAt": "2026-11-20T16:23:28",
+      "sha256": "fbf72d741817b4509a6d8cbe3cca297671dc3fe9781b5f016d108856d2171652",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-budget.xls"
     },
     {
@@ -103,8 +103,8 @@
       "roleLabel": "PU-wise Month-wise Actual",
       "relativePath": "data/source-files/2026-2027/pu-month-actual.xls",
       "size": 16896,
-      "modifiedAt": "2026-11-10T10:30:16",
-      "sha256": "bb4e57e9fe64ce65329ee256daecc34fd73e7f290ae31af340d4268545a46225",
+      "modifiedAt": "2026-11-20T16:23:40",
+      "sha256": "c7a5cb72222cf49d17d8bf04a7db45fe24c7cf4fa59e64f2acf6dcc849d39003",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-month-actual.xls"
     },
     {
@@ -113,9 +113,9 @@
       "role": "detail_budget",
       "roleLabel": "Department / SMH PU-wise Budget",
       "relativePath": "data/source-files/2026-2027/pu-dept-demand-smh-budget.xls",
-      "size": 1545728,
-      "modifiedAt": "2026-11-10T10:30:41",
-      "sha256": "0e34ec188f480d443714587a0eca8da23492b986ef0ffea61c2ed16f490ff067",
+      "size": 1547264,
+      "modifiedAt": "2026-11-20T16:24:29",
+      "sha256": "8b7d30e93a246912937eefad12c16cac7d2344232b032b9e786730bbd08dd597",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-dept-demand-smh-budget.xls"
     },
     {
@@ -124,20 +124,20 @@
       "role": "detail_actual",
       "roleLabel": "Department / SMH PU-wise Month-wise Actual",
       "relativePath": "data/source-files/2026-2027/pu-dept-demand-smh-actual.xls",
-      "size": 581120,
-      "modifiedAt": "2026-11-10T10:30:51",
-      "sha256": "a55813b63e984630e1a34ce15750505b6f8a20bf2ba98cfddf3d1f16725343d8",
+      "size": 582144,
+      "modifiedAt": "2026-11-20T16:24:40",
+      "sha256": "16c867c2c24a4f81d7ee335cd3c6091cd55c611272487a4ea21d169533672ed6",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-dept-demand-smh-actual.xls"
     },
     {
       "name": "demand-smh-budget.xls",
-      "originalName": "DEMAND-SMH-BUGDET.xls",
+      "originalName": "demand-smh-budget.xls",
       "role": "demand_budget",
       "roleLabel": "Demand/SMH Budget Summary",
       "relativePath": "data/source-files/2026-2027/demand-smh-budget.xls",
       "size": 9216,
-      "modifiedAt": "2026-11-10T10:29:53",
-      "sha256": "be3514a210171f4799dbf8a562516f1ce4a8887e241cf4af092608b6eed879d0",
+      "modifiedAt": "2026-11-20T16:24:06",
+      "sha256": "ebf63cf0e8939563487b16456f84fd65ed321b17d3a677c8e7691c43edebfab4",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/demand-smh-budget.xls"
     },
     {
@@ -147,8 +147,8 @@
       "roleLabel": "Demand/SMH Month-wise Actual Summary",
       "relativePath": "data/source-files/2026-2027/demand-smh-actual.xls",
       "size": 8192,
-      "modifiedAt": "2026-11-10T10:30:02",
-      "sha256": "31966f29bddb654920337891f07c6afba5df8ab3703d94e6acac31cd68d1fa36",
+      "modifiedAt": "2026-11-20T16:24:18",
+      "sha256": "a887b53f62b0a87670655c6ba1bb9d6ac958237b87a38366dd297f4aea0bd96f",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/demand-smh-actual.xls"
     }
   ],
@@ -161,7 +161,7 @@
       "reason": "AU + SMH + month actual columns"
     },
     {
-      "file": "DEMAND-SMH-BUGDET.xls",
+      "file": "demand-smh-budget.xls",
       "role": "demand_budget",
       "roleLabel": "Demand/SMH Budget Summary",
       "score": 70,
@@ -224,7 +224,7 @@
   ],
   "actionLog": [
     {
-      "at": "2026-11-10T10:35:07+05:30",
+      "at": "2026-11-20T16:28:26+05:30",
       "action": "Local source files detected by sheet contents, parsed, verified and written into static portal data",
       "status": "confirmed",
       "files": [
@@ -232,19 +232,19 @@
         "PU-wise Month-wise Actual: PU-MONTH-ACTUAL.xls",
         "Department / SMH PU-wise Budget: PU-DEPT-DEMAND-SMH-BUDGET.xls",
         "Department / SMH PU-wise Month-wise Actual: PU-DEPT-DEMAND-SMH-ACTUAL.xls",
-        "Demand/SMH Budget Summary: DEMAND-SMH-BUGDET.xls",
+        "Demand/SMH Budget Summary: demand-smh-budget.xls",
         "Demand/SMH Month-wise Actual Summary: DEMAND-SMH-ACTUAL.xls"
       ],
       "summary": {
         "puBudgetRows": 47,
         "puMonthRows": 40,
         "detailRows": 922,
-        "detailBudget": 34475286,
-        "detailActual": 26271735,
+        "detailBudget": 34548846,
+        "detailActual": 26401520,
         "demandRows": 12,
         "latestMonth": "NOV 2026",
         "demandMainAECompleted": 24921722,
-        "demandMainBPCompleted": 19206760,
+        "demandMainBPCompleted": 19249670,
         "pyBudgetRows": 0,
         "pyMonthRows": 0,
         "unit": "Rs '000"
@@ -254,7 +254,7 @@
   "bpMode": "Completed through OCT 2026; NOV 2026 is current running month; latest uploaded actual month detected as NOV 2026",
   "smokeTest": {
     "ok": true,
-    "testedAt": "2026-11-10T10:35:07+05:30",
+    "testedAt": "2026-11-20T16:28:26+05:30",
     "sourceFileCount": 6,
     "calculationGate": true,
     "unitGate": true,
@@ -263,9 +263,9 @@
     "reportingCutoff": "Completed through OCT 2026; NOV 2026 is current running month; latest uploaded actual month detected as NOV 2026"
   },
   "history": {
-    "latestSnapshotId": "2026-11-10_103507_3201baca514d",
-    "snapshotCount": 14,
+    "latestSnapshotId": "2026-11-20_162826_102566161784",
+    "snapshotCount": 15,
     "indexPath": "data/mb-budget-sync/history/history-index.json",
-    "snapshotPath": "data/mb-budget-sync/history/2026-11-10_103507_3201baca514d/snapshot-data.json"
+    "snapshotPath": "data/mb-budget-sync/history/2026-11-20_162826_102566161784/snapshot-data.json"
   }
 }
