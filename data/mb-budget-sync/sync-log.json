@@ -1,6 +1,6 @@
 [
   {
-    "at": "2026-11-30T11:32:42+05:30",
+    "at": "2026-12-14T11:33:54+05:30",
     "action": "Local source files detected by sheet contents, parsed, verified and written into static portal data",
     "status": "confirmed",
     "files": [
@@ -14,13 +14,13 @@
     "summary": {
       "puBudgetRows": 47,
       "puMonthRows": 40,
-      "detailRows": 922,
+      "detailRows": 925,
       "detailBudget": 34548846,
-      "detailActual": 26459071,
+      "detailActual": 29541791,
       "demandRows": 12,
-      "latestMonth": "NOV 2026",
-      "demandMainAECompleted": 24921722,
-      "demandMainBPCompleted": 19249670,
+      "latestMonth": "DEC 2026",
+      "demandMainAECompleted": 28148406,
+      "demandMainBPCompleted": 21999623,
       "pyBudgetRows": 0,
       "pyMonthRows": 0,
       "unit": "Rs '000"

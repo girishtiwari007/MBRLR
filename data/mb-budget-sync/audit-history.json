@@ -3265,5 +3265,93 @@
       "exportGate": true,
       "reportingCutoff": "Completed through OCT 2026; NOV 2026 is current running month; latest uploaded actual month detected as NOV 2026"
     }
+  },
+  {
+    "testedAt": "2026-12-14T11:33:54+05:30",
+    "sourceRevision": "0b3135f02a7f",
+    "assetVersion": "20261214-history-compare19-autoexports-0b3135f02a7f",
+    "sourceFolder": "D:\\PORTAL DATA\\current year",
+    "monthStatus": {
+      "systemMonth": "DEC 2026",
+      "reportingCurrentMonth": "DEC 2026",
+      "latestUploadedMonth": "DEC 2026",
+      "completedThrough": "NOV 2026",
+      "reportingMonthIndex": 8,
+      "completedMonthCount": 8,
+      "selectionMode": "manual"
+    },
+    "summary": {
+      "puBudgetRows": 47,
+      "puMonthRows": 40,
+      "detailRows": 925,
+      "detailBudget": 34548846,
+      "detailActual": 29541791,
+      "demandRows": 12,
+      "latestMonth": "DEC 2026",
+      "demandMainAECompleted": 28148406,
+      "demandMainBPCompleted": 21999623,
+      "pyBudgetRows": 0,
+      "pyMonthRows": 0,
+      "unit": "Rs '000"
+    },
+    "calculationValidation": {
+      "ok": true,
+      "puMonthMismatches": 0,
+      "detailRows": 925,
+      "detailActual": 29541791,
+      "demandRows": 12,
+      "demandMainAE": 28148406
+    },
+    "portalValidation": {
+      "ok": true,
+      "viewCount": 16,
+      "views": [
+        "tab-liability",
+        "tab-dataexport",
+        "tab-summary",
+        "tab-monthwise",
+        "tab-pumaster",
+        "tab-trend",
+        "tab-aitrend",
+        "tab-historycompare",
+        "tab-bpanalysis",
+        "tab-budgetcontrol",
+        "tab-excessshortfall",
+        "tab-smhdetail",
+        "tab-demandsmh",
+        "tab-remarks",
+        "tab-backup",
+        "tab-admin"
+      ],
+      "freshAsset": "20261214-history-compare19-autoexports-0b3135f02a7f",
+      "reportingMonthIndex": 8,
+      "uploadControls": 0
+    },
+    "exportValidation": {
+      "ok": true,
+      "formats": [
+        "xlsx",
+        "pdf",
+        "pptx"
+      ],
+      "minimumFontPt": 10,
+      "explicitFontRulesChecked": 10,
+      "excel": "Data Export is table-only; landscape, fit-to-one-page-wide, crore values fixed at 2 decimals",
+      "pdf": "Data Export is table-only; A4 landscape, repeating tabular layout, crore values fixed at 2 decimals",
+      "powerPoint": "Data Export is table-only; editable tables on a 16:9 canvas, minimum 10pt",
+      "freshnessGuards": 3,
+      "securityRulesChecked": 5,
+      "dataExportRulesChecked": 10
+    },
+    "smokeTest": {
+      "ok": true,
+      "testedAt": "2026-12-14T11:33:54+05:30",
+      "sourceFileCount": 6,
+      "calculationGate": true,
+      "unitGate": true,
+      "portalGate": true,
+      "exportGate": true,
+      "reportingCutoff": "Completed through NOV 2026; DEC 2026 is current running month; latest uploaded actual month detected as DEC 2026"
+    }
   }
 ]

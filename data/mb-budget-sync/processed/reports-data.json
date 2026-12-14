@@ -4,96 +4,96 @@
       "Demand 03 / SMH 01": {
         "2026-27": {
           "oba": 643222,
-          "ae": 421625,
-          "bp": 375213
+          "ae": 482318,
+          "bp": 428815
         }
       },
       "Demand 04 / SMH 02": {
         "2026-27": {
           "oba": 3882862,
-          "ae": 2558576,
-          "bp": 2265003
+          "ae": 2909498,
+          "bp": 2588575
         }
       },
       "Demand 05 / SMH 03": {
         "2026-27": {
           "oba": 1864843,
           "ae": 2404234,
-          "bp": 1087825
+          "bp": 1243229
         }
       },
       "Demand 06 / SMH 04": {
         "2026-27": {
           "oba": 1353581,
-          "ae": 1249495,
-          "bp": 789589
+          "ae": 1387461,
+          "bp": 902387
         }
       },
       "Demand 07 / SMH 05": {
         "2026-27": {
           "oba": 2111950,
-          "ae": 1422031,
-          "bp": 1231971
+          "ae": 1598090,
+          "bp": 1407967
         }
       },
       "Demand 08 / SMH 06": {
         "2026-27": {
           "oba": 3352566,
-          "ae": 2725437,
-          "bp": 1955664
+          "ae": 3071412,
+          "bp": 2235044
         }
       },
       "Demand 09 / SMH 07": {
         "2026-27": {
           "oba": 4504666,
-          "ae": 3110287,
-          "bp": 2627722
+          "ae": 3561398,
+          "bp": 3003111
         }
       },
       "Demand 10 / SMH 08": {
         "2026-27": {
           "oba": 11607206,
-          "ae": 8497999,
-          "bp": 6770870
+          "ae": 9883631,
+          "bp": 7738137
         }
       },
       "Demand 11 / SMH 09": {
         "2026-27": {
           "oba": 1392832,
-          "ae": 1157727,
-          "bp": 812485
+          "ae": 1270534,
+          "bp": 928555
         }
       },
       "Demand 12 / SMH 10": {
         "2026-27": {
           "oba": 994638,
-          "ae": 626001,
-          "bp": 580206
+          "ae": 714308,
+          "bp": 663092
         }
       },
       "Demand 13 / SMH 11": {
         "2026-27": {
           "oba": 1291067,
-          "ae": 748310,
-          "bp": 753122
+          "ae": 865522,
+          "bp": 860711
         }
       },
       "Demand 12N / SMH 10N": {
         "2026-27": {
           "oba": -13045,
-          "ae": 1904283,
-          "bp": -7610
+          "ae": 2007550,
+          "bp": -8697
         }
       }
     }
   },
   "summary": {
-    "generatedAt": "2026-11-30T11:32:42+05:30",
-    "latestMonth": "NOV 2026",
-    "bpMode": "Completed through OCT 2026; NOV 2026 is current running month; latest uploaded actual month detected as NOV 2026",
+    "generatedAt": "2026-12-14T11:33:54+05:30",
+    "latestMonth": "DEC 2026",
+    "bpMode": "Completed through NOV 2026; DEC 2026 is current running month; latest uploaded actual month detected as DEC 2026",
     "demandRows": 12,
     "demandMainOBA": 32999433,
-    "demandMainBP": 19249670,
-    "demandMainAE": 24921722
+    "demandMainBP": 21999623,
+    "demandMainAE": 28148406
   }
 }

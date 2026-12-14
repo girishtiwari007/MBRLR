@@ -3,15 +3,15 @@
   "mode": "local-portal-sync",
   "sourceRepo": "D:\\PORTAL DATA\\current year",
   "targetRepo": "D:\\github\\MBRLR",
-  "sourceRevision": "0ed515fbbb70",
-  "assetVersion": "20261130-history-compare19-autoexports-0ed515fbbb70",
+  "sourceRevision": "0b3135f02a7f",
+  "assetVersion": "20261214-history-compare19-autoexports-0b3135f02a7f",
   "calculationValidation": {
     "ok": true,
     "puMonthMismatches": 0,
-    "detailRows": 922,
-    "detailActual": 26459071,
+    "detailRows": 925,
+    "detailActual": 29541791,
     "demandRows": 12,
-    "demandMainAE": 24921722
+    "demandMainAE": 28148406
   },
   "unitValidation": {
     "ok": true,
@@ -45,8 +45,8 @@
       "tab-backup",
       "tab-admin"
     ],
-    "freshAsset": "20261130-history-compare19-autoexports-0ed515fbbb70",
-    "reportingMonthIndex": 7,
+    "freshAsset": "20261214-history-compare19-autoexports-0b3135f02a7f",
+    "reportingMonthIndex": 8,
     "uploadControls": 0
   },
   "exportValidation": {
@@ -66,18 +66,18 @@
     "dataExportRulesChecked": 10
   },
   "monthStatus": {
-    "systemMonth": "NOV 2026",
-    "reportingCurrentMonth": "NOV 2026",
-    "latestUploadedMonth": "NOV 2026",
-    "completedThrough": "OCT 2026",
-    "reportingMonthIndex": 7,
-    "completedMonthCount": 7,
+    "systemMonth": "DEC 2026",
+    "reportingCurrentMonth": "DEC 2026",
+    "latestUploadedMonth": "DEC 2026",
+    "completedThrough": "NOV 2026",
+    "reportingMonthIndex": 8,
+    "completedMonthCount": 8,
     "selectionMode": "manual"
   },
   "financialYear": "2026-2027",
-  "generatedAt": "2026-11-30T11:32:42+05:30",
-  "syncedAt": "2026-11-30T11:32:42+05:30",
-  "confirmedAt": "2026-11-30T11:32:42+05:30",
+  "generatedAt": "2026-12-14T11:33:54+05:30",
+  "syncedAt": "2026-12-14T11:33:54+05:30",
+  "confirmedAt": "2026-12-14T11:33:54+05:30",
   "counts": {
     "sourceFiles": 6,
     "processedFiles": 4,
@@ -92,8 +92,8 @@
       "roleLabel": "PU-wise Budget Available",
       "relativePath": "data/source-files/2026-2027/pu-budget.xls",
       "size": 22016,
-      "modifiedAt": "2026-11-30T11:30:58",
-      "sha256": "d1841810320b61b084c8807cd3d86ce1dc3fc4874f3d5d23e9068b2e8c0a9cad",
+      "modifiedAt": "2026-12-14T11:27:31",
+      "sha256": "e698f6195667e16e1eb2e0b67c8aba378dd79840e328368b99318c91b171089e",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-budget.xls"
     },
     {
@@ -103,8 +103,8 @@
       "roleLabel": "PU-wise Month-wise Actual",
       "relativePath": "data/source-files/2026-2027/pu-month-actual.xls",
       "size": 16896,
-      "modifiedAt": "2026-11-30T11:31:07",
-      "sha256": "81542ad38bddd4d0f4da1eb474aee55d17f64debc2ddd15044f269a30d98831b",
+      "modifiedAt": "2026-12-14T11:27:44",
+      "sha256": "49b90e5db12d10d33d57db3bad1edde7cb81cfc2dc7a02b19b5cbab772fd2c27",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-month-actual.xls"
     },
     {
@@ -113,9 +113,9 @@
       "role": "detail_budget",
       "roleLabel": "Department / SMH PU-wise Budget",
       "relativePath": "data/source-files/2026-2027/pu-dept-demand-smh-budget.xls",
-      "size": 1547264,
-      "modifiedAt": "2026-11-30T11:31:20",
-      "sha256": "e9551a4fd14dc4297cd090bf81acee98c9b948912a4f82ae81042e524fa2379d",
+      "size": 1554944,
+      "modifiedAt": "2026-12-14T11:28:13",
+      "sha256": "c9d4d7f503e6cc7995023a9b92f29512b6c093e99f6e7029809a4afdcc965dae",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-dept-demand-smh-budget.xls"
     },
     {
@@ -124,9 +124,9 @@
       "role": "detail_actual",
       "roleLabel": "Department / SMH PU-wise Month-wise Actual",
       "relativePath": "data/source-files/2026-2027/pu-dept-demand-smh-actual.xls",
-      "size": 583680,
-      "modifiedAt": "2026-11-30T11:31:29",
-      "sha256": "4a70f6751ba02c6630f9d640daebf2022b32fa61884b5ddfdc2caf50cd409a88",
+      "size": 596992,
+      "modifiedAt": "2026-12-14T11:28:26",
+      "sha256": "2fd472fce08e381354a2014a74da4fb6e4cf947b432d92d9852723762ec88f3c",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/pu-dept-demand-smh-actual.xls"
     },
     {
@@ -136,8 +136,8 @@
       "roleLabel": "Demand/SMH Budget Summary",
       "relativePath": "data/source-files/2026-2027/demand-smh-budget.xls",
       "size": 9216,
-      "modifiedAt": "2026-11-30T11:30:36",
-      "sha256": "e939b5661cc35e9ee54758186e10c35f14a20ebbb275a3adb3f014eb804efd02",
+      "modifiedAt": "2026-12-14T11:27:54",
+      "sha256": "42379278ce998b41a6b1449322f82467036ab315421727cd1cdc4781e737aacb",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/demand-smh-budget.xls"
     },
     {
@@ -147,8 +147,8 @@
       "roleLabel": "Demand/SMH Month-wise Actual Summary",
       "relativePath": "data/source-files/2026-2027/demand-smh-actual.xls",
       "size": 8192,
-      "modifiedAt": "2026-11-30T11:30:50",
-      "sha256": "5b8c67304a665a930dbf72943994018a91ebce24c3a14610ed219d2a857af597",
+      "modifiedAt": "2026-12-14T11:28:03",
+      "sha256": "d18ada210e2a4caf8cbca66c3d14cded3082542ea8cd2fb64128308ecbc9b5c5",
       "targetPath": "data/mb-budget-sync/source-files/2026-2027/demand-smh-actual.xls"
     }
   ],
@@ -224,7 +224,7 @@
   ],
   "actionLog": [
     {
-      "at": "2026-11-30T11:32:42+05:30",
+      "at": "2026-12-14T11:33:54+05:30",
       "action": "Local source files detected by sheet contents, parsed, verified and written into static portal data",
       "status": "confirmed",
       "files": [
@@ -238,34 +238,34 @@
       "summary": {
         "puBudgetRows": 47,
         "puMonthRows": 40,
-        "detailRows": 922,
+        "detailRows": 925,
         "detailBudget": 34548846,
-        "detailActual": 26459071,
+        "detailActual": 29541791,
         "demandRows": 12,
-        "latestMonth": "NOV 2026",
-        "demandMainAECompleted": 24921722,
-        "demandMainBPCompleted": 19249670,
+        "latestMonth": "DEC 2026",
+        "demandMainAECompleted": 28148406,
+        "demandMainBPCompleted": 21999623,
         "pyBudgetRows": 0,
         "pyMonthRows": 0,
         "unit": "Rs '000"
       }
     }
   ],
-  "bpMode": "Completed through OCT 2026; NOV 2026 is current running month; latest uploaded actual month detected as NOV 2026",
+  "bpMode": "Completed through NOV 2026; DEC 2026 is current running month; latest uploaded actual month detected as DEC 2026",
   "smokeTest": {
     "ok": true,
-    "testedAt": "2026-11-30T11:32:42+05:30",
+    "testedAt": "2026-12-14T11:33:54+05:30",
     "sourceFileCount": 6,
     "calculationGate": true,
     "unitGate": true,
     "portalGate": true,
     "exportGate": true,
-    "reportingCutoff": "Completed through OCT 2026; NOV 2026 is current running month; latest uploaded actual month detected as NOV 2026"
+    "reportingCutoff": "Completed through NOV 2026; DEC 2026 is current running month; latest uploaded actual month detected as DEC 2026"
   },
   "history": {
-    "latestSnapshotId": "2026-11-30_113242_0ed515fbbb70",
-    "snapshotCount": 16,
+    "latestSnapshotId": "2026-12-14_113354_0b3135f02a7f",
+    "snapshotCount": 17,
     "indexPath": "data/mb-budget-sync/history/history-index.json",
-    "snapshotPath": "data/mb-budget-sync/history/2026-11-30_113242_0ed515fbbb70/snapshot-data.json"
+    "snapshotPath": "data/mb-budget-sync/history/2026-12-14_113354_0b3135f02a7f/snapshot-data.json"
   }
 }
