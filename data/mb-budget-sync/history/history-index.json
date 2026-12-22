@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-14T11:33:54+05:30",
-  "latestSnapshotId": "2026-12-14_113354_0b3135f02a7f",
+  "generatedAt": "2026-12-22T13:41:25+05:30",
+  "latestSnapshotId": "2026-12-22_134125_2862a8960a86",
   "snapshots": [
     {
       "id": "2026-09-17_110343_5932b9e68b04",
@@ -308,6 +308,24 @@
         "actual": 30259847,
         "balance": 2726541,
         "utilPct": 91.7343
+      }
+    },
+    {
+      "id": "2026-12-22_134125_2862a8960a86",
+      "label": "2026-12-22 13:41 | DEC 2026 | 2862a8960a86",
+      "generatedAt": "2026-12-22T13:41:25+05:30",
+      "sourceRevision": "2862a8960a86",
+      "assetVersion": "20261222-history-compare19-autoexports-2862a8960a86",
+      "financialYear": "2026-2027",
+      "latestUploadedMonth": "DEC 2026",
+      "completedThrough": "NOV 2026",
+      "sourceFolder": "D:\\PORTAL DATA\\current year",
+      "snapshotPath": "data/mb-budget-sync/history/2026-12-22_134125_2862a8960a86/snapshot-data.json",
+      "totals": {
+        "budget": 32966388,
+        "actual": 30375240,
+        "balance": 2591148,
+        "utilPct": 92.14
       }
     }
   ]
